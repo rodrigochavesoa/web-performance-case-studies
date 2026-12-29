@@ -1,6 +1,7 @@
 # Empresas e casos: nenhum caso entra no Git por padrão.
 # Crie exceções específicas somente após autorização e revisão de privacidade.
 /companies/*
+!/companies/README.md
 
 # Evidências brutas: nunca publicar automaticamente, mesmo em casos autorizados.
 **/raw-traces/
