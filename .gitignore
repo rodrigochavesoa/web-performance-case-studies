@@ -1,0 +1,23 @@
+# Empresas e casos: nenhum caso entra no Git por padrão.
+# Crie exceções específicas somente após autorização e revisão de privacidade.
+/companies/*
+
+# Evidências brutas: nunca publicar automaticamente, mesmo em casos autorizados.
+**/raw-traces/
+**/traces/
+**/Trace-*.json
+**/Trace-*.json.gz
+**/*.json.gz
+**/*.har
+
+# Dados locais, credenciais e caches
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+node_modules/
+.DS_Store
+Thumbs.db
