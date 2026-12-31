@@ -59,12 +59,12 @@ web-performance-case-studies/
         └── <caso-02>/
 ```
 
-A estrutura acima é ilustrativa. O repositório público inicialmente contém apenas a proposta e as regras de organização. Casos individuais serão adicionados após a autorização correspondente.
+A estrutura acima é ilustrativa. Os estudos autorizados são relacionados no [índice de casos](companies/README.md).
 
 ## Ética, privacidade e limites
 
 - As análises são independentes, não invasivas e realizadas sobre a experiência de navegação e recursos disponíveis no navegador.
-- Nenhuma alteração é implantada em sistemas de terceiros; experimentos locais são temporários e reversíveis.
+- Em sistemas de terceiros, nenhuma alteração é implantada. Casos de produto próprio podem incluir intervenções autorizadas e validação em produção.
 - Empresas e casos não autorizados permanecem fora do histórico do Git. O `.gitignore` exclui os diretórios de empresas por padrão.
 - A liberação de um caso exige autorização e revisão do conteúdo antes do commit. Os traces originais não são publicados automaticamente, pois podem conter informações sensíveis.
 - Resultados exploratórios não equivalem a auditorias completas nem permitem presumir a intenção, a autoria ou a qualidade global do código.
