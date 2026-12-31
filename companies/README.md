@@ -14,8 +14,8 @@ Este diretório organiza os estudos de performance web por empresa e por caso.
 
 | Projeto | Estudo | Dados |
 |---|---|---|
-| [RC Store STAFF](https://rcstorestaff.com.br/) | [Otimização de performance web](empresa-anonima/01-catalogo-animado/README.md) | [Métricas](empresa-anonima/01-catalogo-animado/metricas.csv) |
+| [RC Store STAFF](https://rcstorestaff.com.br/) | [Otimização de performance web](rcstorestaff/01-catalogo-animado/README.md) | [Métricas](rcstorestaff/01-catalogo-animado/metricas.csv) |
 
-O identificador de diretório é genérico. O nome do produto foi incluído com autorização específica do responsável.
+O nome do produto e o diretório foram incluídos com autorização específica do responsável.
 
 Consulte a [metodologia do projeto](../README.md) para conhecer o processo de investigação.

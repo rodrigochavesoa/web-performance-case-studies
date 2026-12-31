@@ -4,12 +4,12 @@
 !/companies/README.md
 
 # Caso autorizado individualmente
-!/companies/empresa-anonima/
-/companies/empresa-anonima/*
-!/companies/empresa-anonima/01-catalogo-animado/
-/companies/empresa-anonima/01-catalogo-animado/*
-!/companies/empresa-anonima/01-catalogo-animado/README.md
-!/companies/empresa-anonima/01-catalogo-animado/metricas.csv
+!/companies/rcstorestaff/
+/companies/rcstorestaff/*
+!/companies/rcstorestaff/01-catalogo-animado/
+/companies/rcstorestaff/01-catalogo-animado/*
+!/companies/rcstorestaff/01-catalogo-animado/README.md
+!/companies/rcstorestaff/01-catalogo-animado/metricas.csv
 
 # Evidências brutas: nunca publicar automaticamente, mesmo em casos autorizados.
 **/raw-traces/
