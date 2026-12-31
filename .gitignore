@@ -3,6 +3,14 @@
 /companies/*
 !/companies/README.md
 
+# Caso autorizado individualmente
+!/companies/rcstorestaff/
+/companies/rcstorestaff/*
+!/companies/rcstorestaff/01-catalogo-animado/
+/companies/rcstorestaff/01-catalogo-animado/*
+!/companies/rcstorestaff/01-catalogo-animado/README.md
+!/companies/rcstorestaff/01-catalogo-animado/metricas.csv
+
 # Evidências brutas: nunca publicar automaticamente, mesmo em casos autorizados.
 **/raw-traces/
 **/traces/
